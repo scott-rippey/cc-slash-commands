@@ -26,6 +26,7 @@ Log this session to `docs/SESSION_LOG.md`.
 **What NOT to log:**
 
 - Documentation-only changes (CLAUDE.md restructuring, updating docs/, this log itself)
+- Code review verdicts, deploy status and security scan results (those tools track them)
 - Typo fixes, formatting cleanup, comment updates
 - Refactoring that doesn't change behavior
 - Only log if there were actual code/feature/database changes worth noting
@@ -47,12 +48,14 @@ Completed Stripe webhook integration and tested payment flows. Next: Twilio SMS 
 Set up Groundwork AI project structure and database schema. Next: PDF parsing for estimates.
 ```
 
+**When to run:** before committing, so the entry goes up with the rest of the work. Once the work is pushed, its entry is closed: don't reopen it to record what happened after.
+
 **After writing, cleanup old entries:**
 
 - This log is for recent context only, not permanent history
-- Keep only the 5 most recent date entries
-- If there are more than 5 entries after adding/updating, delete the oldest ones
-- The log should never have more than 5 `## YYYY-MM-DD` sections
+- Keep only the 7 most recent date entries
+- If there are more than 7 entries after adding/updating, delete the oldest ones
+- The log should never have more than 7 `## YYYY-MM-DD` sections
 
 **After writing:**
 Confirm what you did: "Updated today's log" or "Created new entry for today" or "Log already current, no changes needed."

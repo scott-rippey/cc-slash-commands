@@ -130,7 +130,7 @@ New-Item -ItemType SymbolicLink -Path "$env:USERPROFILE\.claude\commands" -Targe
 - Added `/new-command` - creates new slash commands by prompting you for what you need
 
 ### v1.3.0
-- `/log` now auto-cleans old entries, keeping only the 5 most recent
+- `/log` now auto-cleans old entries, keeping only the 7 most recent
 - `/catchup` simplified to always load last 5 entries
 
 ### v1.2.0
